@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>n8n Otomasyon</title>
+</head>
+<body>
+  <h1>n8n Otomasyon Sayfası</h1>
+  <p>Kişisel otomasyon bağlantıları için bilgilendirme sayfasıdır.</p>
+  <a href="#privacy">Gizlilik Politikası</a>
+  <div id="privacy">
+    <p>Bu uygulama yalnızca kendi kişisel hesabınız için OAuth yetkilendirmesi amacıyla kullanılır; üçüncü kişilerle veri paylaşılmaz.</p>
+  </div>
+</body>
+</html>
